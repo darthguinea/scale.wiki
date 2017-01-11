@@ -10,6 +10,10 @@ Table of contents
   * [Basic Usage](#basic-usage)
   * [Server](https://github.com/darthguinea/scale/wiki/Server)
   * [Disks](https://github.com/darthguinea/scale/wiki/Disks)
+  * [Security Groups](https://github.com/darthguinea/scale/wiki/Security-Groups)
+  * [S3 Buckets](https://github.com/darthguinea/scale/wiki/S3-Buckets)
+  * [Tags](https://github.com/darthguinea/scale/wiki/Tags)
+  * [User Data](https://github.com/darthguinea/scale/wiki/User-Data)
 
 
 ## Installation
