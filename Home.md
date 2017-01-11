@@ -8,10 +8,6 @@ Table of contents
 
   * [Installation](#installation)
   * [Basic Usage](#basic-usage)
-  * [User Data](#user-data)
-      * [User Data Params](#user-data-params)
-      * [User Data Functions](#user-data-functions)
-      * [User Data Examples](#user-data-examples)
 
 
 
