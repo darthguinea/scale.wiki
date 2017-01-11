@@ -1,4 +1,7 @@
-## Autoscaling:
+* [Autoscaling Params](#autoscaling-params)
+* [Autoscaling Functions](#autoscaling-functions)
+* [Autoscaling Examples](#autoscaling-examples)
+
 
 Importing:
 ```python
