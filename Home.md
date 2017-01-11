@@ -16,10 +16,6 @@ Table of contents
       * [S3 Bucket Params](#s3-bucket-params)
       * [S3 Bucket Functions](#s3-bucket-functions)
       * [S3 Bucket Examples](#s3-bucket-examples)
-  * [Autoscaling](#autoscaling)
-      * [Autoscaling Params](#autoscaling-params)
-      * [Autoscaling Functions](#autoscaling-functions)
-      * [Autoscaling Examples](#autoscaling-examples)
 
 
 
