@@ -22,15 +22,7 @@ No parameters for Disks
 | --- | --- | --- | --- |
 
 
-### Disks Functions
-
-| Function | Description |
-| --- | --- | --- |
-| add() | Create virtual disk |
-| get() | Return disks object |
-
-
-#### Function Parameters
+### Function Parameters
 
 | Function | Params             | Default       | Description                                   |
 | ---      | ---                | ---           | ---                                           |
@@ -44,7 +36,7 @@ No parameters for Disks
 | get()    |                    |               | Return devices                                |
 
 
-# Disks Examples:
+### Disks Examples:
 
 ```python
 from scale.server.disks import Disks
