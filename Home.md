@@ -26,18 +26,6 @@ Table of contents
       * [Autoscaling Params](#autoscaling-params)
       * [Autoscaling Functions](#autoscaling-functions)
       * [Autoscaling Examples](#autoscaling-examples)
-  * [Disks](#disks)
-      * [Disks Params](#disks-params)
-      * [Disks Functions](#disks-functions)
-      * [Function Parameters](#function-parameters)
-      * [Disks Examples](#disks-examples)
-  * [Security Groups](#security-groups)
-      * [Security Group Params](#security-group-params)
-      * [Security Group Functions](#security-group-functions)
-      * [Security Group Examples](#security-group-examples)
-          * [Adding Rules](#adding-rules)
-          * [Deleting Rules](#deleting-rules)
-          * [Deleting All Rules](#deleting-all-rules)
 
 
 
