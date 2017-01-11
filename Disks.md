@@ -1,8 +1,7 @@
   * [Disks](#disks)
-      * [Disks Params](#disks-params)
-      * [Disks Functions](#disks-functions)
-      * [Function Parameters](#function-parameters)
-      * [Disks Examples](#disks-examples)
+      * [Disk Params](#disks-params)
+      * [Disk Functions](#disk-functions)
+      * [Disk Examples](#disk-examples)
 
 
 ## Disks:
@@ -14,7 +13,7 @@ from scale.server.disks import Disks
 ```
 
 
-### Disks Parameters
+### Disk Parameters
 
 No parameters for Disks
 
@@ -22,7 +21,7 @@ No parameters for Disks
 | --- | --- | --- | --- |
 
 
-### Function Parameters
+### Disk Functions
 
 | Function | Params             | Default       | Description                                   |
 | ---      | ---                | ---           | ---                                           |
@@ -36,7 +35,9 @@ No parameters for Disks
 | get()    |                    |               | Return devices                                |
 
 
-### Disks Examples:
+### Disk Examples:
+
+This will add two disks, one 100Gb and the other 1024Gb and make them available to the drives /dev/sda1 and /dev/xvdf respectively
 
 ```python
 from scale.server.disks import Disks
