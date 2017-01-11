@@ -8,12 +8,6 @@ Table of contents
 
   * [Installation](#installation)
   * [Basic Usage](#basic-usage)
-  * [Tags](#tags)
-      * [Tags Examples](#tags-examples)
-  * [Server](#server)
-      * [Server Params](#server-params)
-      * [Server Functions](#server-functions)
-      * [Server Examples](#server-examples)
   * [User Data](#user-data)
       * [User Data Params](#user-data-params)
       * [User Data Functions](#user-data-functions)
