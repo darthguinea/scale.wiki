@@ -45,16 +45,6 @@ python example.py
 ```
 
 
-
-## Server:
-
-Importing:
-
-```python
-from scale.server.server import Server
-```
-
-
 ## User Data
 
 Importing:
