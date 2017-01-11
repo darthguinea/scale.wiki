@@ -4,6 +4,13 @@
 
 
 
+### Importing:
+
+```python
+from scale.server.server import Server
+```
+
+
 ### Server Params:
 
 | Parameter | Required | Default Value | Description |
