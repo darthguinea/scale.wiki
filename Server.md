@@ -35,7 +35,10 @@
 ```python
 from scale.server.server import Server
 
-Server(keypair='stage', ec2_environment='default', region='us-west-1', name='my_awesome_server').create()
+Server(keypair='stage', 
+       ec2_environment='default', 
+       region='us-west-1', 
+       name='my_awesome_server').create()
 ```
 
 
