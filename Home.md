@@ -8,7 +8,7 @@ Table of contents
 
   * [Installation](#installation)
   * [Basic Usage](#basic-usage)
-
+  * [Server](https://github.com/darthguinea/scale/wiki/Server)
 
 ## Installation
 
