@@ -7,7 +7,6 @@ Table of contents
 =================
 
   * [Installation](#installation)
-  * [Basic Usage](#basic-usage)
   * [Server](https://github.com/darthguinea/scale/wiki/Server)
   * [Disks](https://github.com/darthguinea/scale/wiki/Disks)
   * [Security Groups](https://github.com/darthguinea/scale/wiki/Security-Groups)
