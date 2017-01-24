@@ -28,10 +28,14 @@ route = Route53()
 
 ### Route53 Functions
 
-| Function | Description |
-| --- | --- |
-| add() | Add list of rules |
-| delete() | Delete list of rules |
+| Function              | Required      | Param         | Description                                           |
+| ---                   | ---           | ---           | ---                                                   |
+| add                   |               | name=None     | Bucket name, can also be passed into constructor      |
+|                       | Y             | files=[]      | List of files to upload                               |
+|                       | N             | location=''   | Location in bucket `example/folder/file_loc`          |
+|                       |               |               |                                                       |
+| delete_files()        | N             | name=None     | Bucket name, can also be passed into constructor      |
+|                       | Y             | files=[]      | Files to be deleted from S3 bucket                    |
 
 
 `.add_rule()` is used to add a rule to a security group manually
