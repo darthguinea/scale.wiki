@@ -53,3 +53,24 @@ s3.delete_files(name='this-is-my-bucket', files=files)
 s3.delete_bucket(name='this-is-my-bucket')
 ```
 
+Or
+```python
+from scale.storage.s3_bucket import S3Bucket
+
+s3 = S3Bucket(name='this-is-my-bucket')
+
+files = [
+    'README.md',
+    'setup.py'
+    ]
+
+s3.create_bucket()
+
+s3.upload_files(files=files)
+
+s3.delete_files(files=files)
+
+s3.delete_bucket(name='another-bucket')
+```
+
+
