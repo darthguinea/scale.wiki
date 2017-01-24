@@ -2,9 +2,8 @@
       * [Route53 Params](#security-group-params)
       * [Route53 Functions](#route53-functions)
       * [Route53 Examples](#route53-examples)
-          * [Adding Rules](#adding-rules)
-          * [Deleting Rules](#deleting-rules)
-          * [Deleting All Rules](#deleting-all-rules)
+          * [Private Zone](#private-zone)
+          * [Hosted Zone](#hosted-zone)
 
 
 ## Route53 (DNS):
@@ -28,76 +27,42 @@ route = Route53()
 
 ### Route53 Functions
 
-| Function              | Required      | Param         | Description                                           |
+| Function              | Param         | Required      | Description                                           |
 | ---                   | ---           | ---           | ---                                                   |
-| add                   |               | name=None     | Bucket name, can also be passed into constructor      |
-|                       | Y             | files=[]      | List of files to upload                               |
-|                       | N             | location=''   | Location in bucket `example/folder/file_loc`          |
+| create_zone()         | name=None     | Y             | Hosted zone name (example.com)                        |
+|                       | vpc_id        | N             | VPC Id to associate to DNS Name                       |
+|                       | private=False | N             | Location in bucket `example/folder/file_loc`          |
 |                       |               |               |                                                       |
-| delete_files()        | N             | name=None     | Bucket name, can also be passed into constructor      |
-|                       | Y             | files=[]      | Files to be deleted from S3 bucket                    |
+| add()                 | name=None     | Y             | DNS Name to add                                       |
+|                       | type='A'      | N             | Name type ('SOA'|'A'|'TXT'|'NS'|'CNAME'|'MX'|'NAPTR'|'PTR'|'SRV'|'SPF'|'AAAA')                                            |
+|                       | address=None  | Y             | IP, CNAME address (e.g 10.0.2.1 / myaddr.example.com) |
+|                       | weight=10     | N             | For MX records                                        |
+|                       | ttl=300       | N             | Time To Live (Default 5 minutes)                      |
+|                       | private=False | N             | If the record is for a private hosted zone or not     |
+|                       | comment=None  | N             | Comment                                               |
 
-
-`.add_rule()` is used to add a rule to a security group manually
-```
-.add_rule(self, 
-            group_id=None, 
-            ip="127.0.0.1/32", 
-            from_port=80, 
-            to_port=80, 
-            protocol="tcp")
-```           
 
 
 ### Route53 Examples:
 
-Create security group & server then add the security group to the server:
-```python
-from scale.server.server import Server
-from scale.security.security_group import SecurityGroup
+#### Private Zone
+```
+from scale.net.route53 import Route53
 
+route = Route53()
 
-rules = [{"IP": "10.0.2.1/32", 'FromPort': "80", 'ToPort': "80", 'Protocol': "tcp"},
-        {"IP": "172.16.32.1/32", 'FromPort': "80", 'ToPort': "80", 'Protocol': "tcp"}]
-
-
-my_sg_id = SecurityGroup(name='p-web', 
-                            region='us-west-1', 
-                            description='web server sg', 
-                            rules=rules).create()
-
-Server(keypair='stage', security_groups=[my_sg_id], 
-                ec2_environment='default', region='us-west-1', 
-                name='my_awesome_server').create()
-
+route53.create_zone(name='example.com', private=True)
+route53.add(name='vpn.example.example.com', address='10.0.2.1', private=True)
+route53.delete(name='vpn.example.example.com', address='10.0.2.1', private=True)
 ```
 
-
-#### Adding Rules:
-```python
-sg = SecurityGroup(name='p-web', region='us-west-1', description='web server sg')
-
-rules = [{"IP": "10.0.2.1/32", 'FromPort': "80", 'ToPort': "80", 'Protocol': "tcp"}, 
-        {"IP": "172.16.32.1/32", 'FromPort': "80", 'ToPort': "80", 'Protocol': "tcp"}]
-
-sg.add(rules=rules)
+#### Hosted Zone
 ```
+from scale.net.route53 import Route53
 
+route = Route53()
 
-
-#### Deleting Rules:
-```python
-sg = SecurityGroup(name='p-web', region='us-west-1', description='web server sg')
-
-sg.add(rules=rules)
-
-sg.delete(rules=[{"IP": "172.16.32.1/32", 'FromPort': "80", 'ToPort': "80", 'Protocol': "tcp"}])
-```
-
-
-
-#### Deleting All Rules:
-This is an example of creating a `Security Group`, adding rules to it, then deleting all of the rules:
-```python
-
+route53.create_zone(name='web.example.com')
+route53.add(name='server1.web.example.com', '123.123.123.123')
+route53.add(name='server2.web.example.com', '123.123.123.123')
 ```
