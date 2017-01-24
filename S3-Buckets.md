@@ -1,8 +1,8 @@
 * [S3 Bucket Params](#s3-bucket-params)
 * [S3 Bucket Functions](#s3-bucket-functions)
 * [S3 Bucket Examples](#s3-bucket-examples)
-        * [Example Function Mode](#example-function-mode)
-        * [Example Constructor Mode](#example-constructor-mode)
+    * [Example Function Mode](#example-function-mode)
+    * [Example Constructor Mode](#example-constructor-mode)
 
 
 ## S3 Bucket:
