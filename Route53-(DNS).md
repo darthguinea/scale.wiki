@@ -51,9 +51,9 @@ from scale.net.route53 import Route53
 
 route = Route53()
 
-route53.create_zone(name='example.com', private=True)
-route53.add(name='vpn.example.example.com', address='10.0.2.1', private=True)
-route53.delete(name='vpn.example.example.com', address='10.0.2.1', private=True)
+route.create_zone(name='example.com', private=True)
+route.add(name='vpn.example.example.com', address='10.0.2.1', private=True)
+route.delete(name='vpn.example.example.com', address='10.0.2.1', private=True)
 ```
 
 #### Hosted Zone
@@ -62,7 +62,7 @@ from scale.net.route53 import Route53
 
 route = Route53()
 
-route53.create_zone(name='web.example.com')
-route53.add(name='server1.web.example.com', '123.123.123.123')
-route53.add(name='server2.web.example.com', '123.123.123.123')
+route.create_zone(name='web.example.com')
+route.add(name='server1.web.example.com', '123.123.123.123')
+route.add(name='server2.web.example.com', '123.123.123.123')
 ```
