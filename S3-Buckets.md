@@ -1,6 +1,9 @@
 * [S3 Bucket Params](#s3-bucket-params)
 * [S3 Bucket Functions](#s3-bucket-functions)
 * [S3 Bucket Examples](#s3-bucket-examples)
+        * [Example Function Mode](#example-function-mode)
+        * [Example Constructor Mode](#example-constructor-mode)
+
 
 ## S3 Bucket:
 
@@ -34,6 +37,7 @@ from scale.storage.s3_bucket import S3Bucket
 
 ## S3 Bucket Examples:
 
+### Example Function Mode
 ```python
 from scale.storage.s3_bucket import S3Bucket
 
@@ -53,7 +57,8 @@ s3.delete_files(name='this-is-my-bucket', files=files)
 s3.delete_bucket(name='this-is-my-bucket')
 ```
 
-Or
+### Example Constructor Mode
+
 ```python
 from scale.storage.s3_bucket import S3Bucket
 
