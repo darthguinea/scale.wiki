@@ -12,24 +12,24 @@ from scale.storage.s3_bucket import S3Bucket
 
 ## S3 Bucket Params:
 
-| Parameter             | Required |     Default Value  | Description           |
-| ---                   | ---      |      ---           | ---                   |
-| ec2_environment       | Y        | 'default'          |                       |
-| region                | Y        | 'us-east-1'        |                       |
-| name                  | N        | None               |                       |
+| Parameter             |     Default Value   | Required   | Description           |
+| ---                   | ---                 | ---        | ---                   |
+| ec2_environment       | 'default'           |      N     |                       |
+| region                | 'us-east-1'         |      N     |                       |
+| name                  | None                |      N     |                       |
 
 
 ## S3 Bucket Functions:
 
 
-| Function              | Required      | Param         | Description                                           |
+| Function              | Param         | Required      | Description                                           |
 | ---                   | ---           | ---           | ---                                                   |
-| uploaded_files        | N             | name=None     | Bucket name, can also be passed into constructor      |
-|                       | Y             | files=[]      | List of files to upload                               |
-|                       | N             | location=''   | Location in bucket `example/folder/file_loc`          |
+| uploaded_files        | name=None     | N             | Bucket name, can also be passed into constructor      |
+|                       | files=[]      | Y             | List of files to upload                               |
+|                       | location=''   | N             | Location in bucket `example/folder/file_loc`          |
 |                       |               |               |                                                       |
-| delete_files()        | N             | name=None     | Bucket name, can also be passed into constructor      |
-|                       | Y             | files=[]      | Files to be deleted from S3 bucket                    |
+| delete_files()        | name=None     | N             | Bucket name, can also be passed into constructor      |
+|                       | files=[]      | Y             | Files to be deleted from S3 bucket                    |
 
 
 ## S3 Bucket Examples:
