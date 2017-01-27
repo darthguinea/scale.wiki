@@ -73,6 +73,7 @@ route.add(name='server2.web.example.com', '123.123.123.123')
 ```
 
 #### Delete Hosted Zone
+**Warning** - This will delete all host records associated with this zone as well as the hosted zone itself.
 ```
 from scale.net.route53 import Route53
 
