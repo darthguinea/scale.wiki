@@ -4,6 +4,7 @@
       * [Route53 Examples](#route53-examples)
           * [Private Zone](#private-zone)
           * [Hosted Zone](#hosted-zone)
+          * [Delete Zone](#hosted-zone)
 
 
 ## Route53 (DNS):
@@ -30,8 +31,10 @@ route = Route53()
 | Function              | Param         | Required      | Description                                           |
 | ---                   | ---           | ---           | ---                                                   |
 | create_zone()         | name=None     | Y             | Hosted zone name (example.com)                        |
-|                       | vpc_id        | N             | VPC Id to associate to DNS Name                       |
-|                       | private=False | N             | Location in bucket `example/folder/file_loc`          |
+|                       | private=False | N             | If the record is for a private hosted zone or not     |
+|                       |               |               |                                                       |
+| delete_zone()         | name=None     | Y             | Hosted zone name (example.com)                        |
+|                       | private=False | N             | If the record is for a private hosted zone or not     |
 |                       |               |               |                                                       |
 | add()                 | name=None     | Y             | DNS Name to add                                       |
 |                       | type='A'      | N             | Name type ('SOA'|'A'|'TXT'|'NS'|'CNAME'|'MX'|'NAPTR'|'PTR'|'SRV'|'SPF'|'AAAA')                                            |
@@ -40,7 +43,9 @@ route = Route53()
 |                       | ttl=300       | N             | Time To Live (Default 5 minutes)                      |
 |                       | private=False | N             | If the record is for a private hosted zone or not     |
 |                       | comment=None  | N             | Comment                                               |
-
+|                       |               |               |                                                       |
+| delete()              | name=None     | Y             | Hosted zone name (example.com)                        |
+|                       | private=False | N             | If the record is for a private hosted zone or not     |
 
 
 ### Route53 Examples:
@@ -65,4 +70,13 @@ route = Route53()
 route.create_zone(name='web.example.com')
 route.add(name='server1.web.example.com', '123.123.123.123')
 route.add(name='server2.web.example.com', '123.123.123.123')
+```
+
+#### Delete Hosted Zone
+```
+from scale.net.route53 import Route53
+
+route = Route53()
+
+route.delete_zone(name='web.example.com')
 ```
