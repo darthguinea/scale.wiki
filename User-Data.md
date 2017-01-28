@@ -18,6 +18,12 @@ from scale.utils.user_data import UserData
 
 ### User Data Functions
 
+| Function | Params             | Default       | Description                                     |
+| ---      | ---                | ---           | ---                                             |
+| create() | name               | 'ubuntu'      | Name of the data file to use (under scale/data) |
+|          | params             | None          | File variables i.e. {environment} params = { 'environment': 'stage' } , see data/ubuntu file for example and examples below |
+|          |                    |               |                                                 |
+| open()   | name               | None          | External file to open, can be used for params   |
 
 
 ### User Data Examples
