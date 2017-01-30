@@ -1,6 +1,8 @@
   * [Tags](#Tags)
       * [Tags Functions](#tags-functions)
       * [Tags Examples](#tags-examples)
+          * [Example server deploy] (#example-server-deploy)
+          * [Example iterator deploy] (#example-iterator)
 
 
 ## Tags:
