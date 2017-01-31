@@ -1,6 +1,10 @@
   * [ServerInfo](#serverinfo)
-      * [Info Params](#security-group-params)
-      * [Route53 Functions](#route53-functions)
+      * [ServerInfo Params](#serverinfo-params)
+      * [ServerInfo Functions](#serverinfo-functions)
+      * [ServerInfo Examples](#serverinfo-servers)
+          * [Searching for servers](#searching-for-servers)
+  * [Filters](#filters)
+      * [Filters Params](#filters-params)
 
 
 ## ServerInfo:
@@ -21,7 +25,8 @@ from scale.info.server_info import ServerInfo
 | --- | --- | --- | --- |
 | ec2_environment | N | 'default' | Set the AWS environment, profiles are in ~/.aws/credentials |
 | region | N | 'us-west-1' | Set AWS region, i.e. `us-east-1`, `us-west-2` |
-| filters=[]| N | [] | Pass in a filter to use when searching for servers |
+| filters | N | [] | Pass in a filter to use when searching for servers |
+
 
 ### Examples
 
@@ -45,3 +50,23 @@ print si.instances()
 
 print si.count()
 ```
+
+
+## Filters:
+
+Importing:
+
+```python
+from scale.info.filters import Filters
+```
+
+
+### Filters Params
+
+| Parameter | Required | Default Value | Description |
+| --- | --- | --- | --- |
+| ec2_environment | N | 'default' | Set the AWS environment, profiles are in ~/.aws/credentials |
+| region | N | 'us-west-1' | Set AWS region, i.e. `us-east-1`, `us-west-2` |
+| name | N | None | Server name, you can use * here, example 'webserver*' |
+| state | N | None | Can be one of the following: pending, running, shutting-down, terminated, stopping, stopped |
+| tags | N | Tags() | You can search via tags |
